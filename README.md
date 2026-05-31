@@ -5,9 +5,9 @@
 Hệ thống điều hướng dữ liệu (Backend API) quản lý thông tin sinh viên và người hướng dẫn khoa học, được phát triển trên môi trường **Node.js** sử dụng **Express Framework** và lưu trữ đồng bộ dữ liệu trực tuyến tại **Cloud Database MySQL (Aiven)**.
 
 ## 👥 1. Thông Tin Thành Viên & Dự Án
-* **Họ và tên:** [Điền Họ và Tên của Bạn vào đây]
-* **Mã số sinh viên (MSV):** [Điền Mã số sinh viên của Bạn]
-* **Lớp:** [Điền Tên Lớp học phần]
+* **Họ và tên:** Nguyễn Văn Lãi
+* **Mã số sinh viên (MSV):** 24100294
+* **Lớp:** thiết kế web nâng cao (N03)
 * **Tên Repository (Kho mã nguồn):** `thietkeweb`
 * **Môi trường triển khai:** GitHub Codespaces & Cloud Aiven MySQL
 
@@ -44,28 +44,30 @@ Hệ thống xây dựng hoàn chỉnh 4 chức năng cốt lõi thuộc nhóm t
   "EMAIL": "lai@gmail.com",
   "Tutor_Id": "1000"
 }
-### 📤 3.3. Chức năng Cập nhật (UPDATE)
-* **Phương thức (Method): PUT
+```
+📤 3.3. Chức năng Cập nhật (UPDATE)
+Phương thức (Method): PUT
 
-* **Đường dẫn (URL): /api/students/:sid (Ví dụ cụ thể: /api/students/2026)
+Đường dẫn (URL): /api/students/:sid (Ví dụ cụ thể: /api/students/2026)
 
-* **Định dạng cấu hình Postman: Chọn tab Body -> tích chọn raw -> chọn định dạng JSON
+Định dạng cấu hình Postman: Chọn tab Body -> tích chọn raw -> chọn định dạng JSON
 
-* **Cấu trúc Body dữ liệu mẫu:
+Cấu trúc Body dữ liệu mẫu:
 
-JSON
+```JSON
 {
-  "SNAME": "Nguyen Van Lai Chinh Sua",
-  "EMAIL": "lai_sua@gmail.com",
+  "SNAME": "le nam khanh",
+  "EMAIL": "khanh@gmail.com",
   "Tutor_Id": "1000"
 }
-```Trạng thái phản hồi thành công: 200 OK
+```
+Trạng thái phản hồi thành công: 200 OK
 
-### 📤3.4. Chức năng Xóa vĩnh viễn (DELETE)
-* **Phương thức (Method): DELETE
+📤 3.4. Chức năng Xóa vĩnh viễn (DELETE)
+Phương thức (Method): DELETE
 
-* **Đường dẫn (URL): /api/students/:sid (Ví dụ cụ thể: /api/students/2026)
+Đường dẫn (URL): /api/students/:sid (Ví dụ cụ thể: /api/students/2026)
 
-* **Cấu hình trên Postman: Không truyền dữ liệu Body (none).
+Cấu hình trên Postman: Không truyền dữ liệu Body (none).
 
-```Trạng thái phản hồi thành công: 200 OK
+Trạng thái phản hồi thành công: 200 OK
