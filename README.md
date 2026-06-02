@@ -1,6 +1,6 @@
 # thietkeweb
 
-# BÀI TẬP LỚN: KẾT NỐI CSDL VÀ THỰC HIỆN CRUD API QUẢN LÝ SINH VIÊN
+#  KẾT NỐI CSDL VÀ THỰC HIỆN CRUD API QUẢN LÝ SINH VIÊN
 
 Hệ thống điều hướng dữ liệu (Backend API) quản lý thông tin sinh viên và người hướng dẫn khoa học, được phát triển trên môi trường **Node.js** sử dụng **Express Framework** và lưu trữ đồng bộ dữ liệu trực tuyến tại **Cloud Database MySQL (Aiven)**.
 
